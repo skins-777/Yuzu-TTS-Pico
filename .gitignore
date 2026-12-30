@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+/*.wav
+/check.pyz
+.DS_Store
+Thumbs.db

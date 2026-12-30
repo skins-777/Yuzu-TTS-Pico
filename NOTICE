@@ -1,0 +1,44 @@
+Yuzu-TTS Mini v1
+Copyright 2026 Willow contributors
+
+The project Python source, phone index and neural network weights in yuzu-mini.npz
+are licensed under the Apache License, Version 2.0. See LICENSE.
+
+Third-party material
+
+english.json.gz is a separate CC BY 4.0 pronunciation resource adapted from
+the English (US) ARPA dictionary maintained by Montreal Forced Aligner.
+We selected one highest-probability pronunciation per dictionary entry,
+removed probability fields and compressed the resulting JSON.
+https://mfa-models.readthedocs.io/en/latest/dictionary/English/English%20%28US%29%20ARPA%20dictionary%20v3_0_0.html
+https://creativecommons.org/licenses/by/4.0/
+The maintainers cite Kyle Gorman, Jonathan Howell and Michael Wagner (2011),
+Prosodylab-Aligner, Canadian Acoustics 39(3), 192–193.
+
+Training data credit
+Evelina Bakhturina, Vitaly Lavrukhin, Boris Ginsburg and Yang Zhang (2021).
+Hi-Fi Multi-Speaker English TTS Dataset, NVIDIA, OpenSLR 109. CC BY 4.0.
+https://www.openslr.org/109/
+https://creativecommons.org/licenses/by/4.0/
+We selected reader 92, filtered and segmented speech, adjusted gain, resampled
+to 24 kHz and aligned words and sounds. Source recordings are excluded.
+
+PyTorch and NumPy are separate dependencies under their own licenses.
+
+Yuzu-TTS Pico
+Modified from Yuzu-TTS Mini v1. Changes include structured pruning, mixed
+precision compression, speaker folding and a new inference loader. We
+removed unused speaker inputs, rows and outputs. Pico uses smaller
+feed-forward layers, sparse connections and separate low-rank branches.
+We also revised the decoder and interface. The code, phone index and
+voice weights in pico.bin retain the Apache 2.0 license.
+
+Yuzu-TTS Pico pronunciation data
+
+english.bin adapts the CC BY 4.0 English ARPA pronunciation resource
+credited above into a quantized spelling-to-phoneme predictor and an
+exception table. We trained the predictor on Mini's dictionary and gave
+priority to common English words and words found in the training text
+for the same Hi-Fi TTS reader. The adapted pronunciation data is provided
+under CC BY 4.0. No endorsement by the original authors is implied.
+https://creativecommons.org/licenses/by/4.0/

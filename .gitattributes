@@ -1,0 +1,7 @@
+* -text
+extracted/** -text
+*.bin binary
+*.pyz binary
+*.wav binary
+*.pdf binary
+*.png binary

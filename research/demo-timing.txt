@@ -1,0 +1,20 @@
+Archive SHA-256 29bb20c04b58c190497a3ac1b3d78d1144b15b1a4473e1d662609310e1c7358b
+Python 3.12.14 PyTorch 2.8.0+cu126 NumPy 2.3.5
+One CPU thread, default sparse playback, seed 106, 24 kHz mono
+Warm run 1  0.527232 s
+Warm run 2  0.493070 s
+Warm run 3  0.481947 s
+Warm run 4  0.485106 s
+Warm run 5  0.492988 s
+Median  0.492988 s
+Speech before presentation pauses  24.720 s
+Take 1  0.433 s  3.360 s  1.75000x gain
+Take 2  3.867 s  2.370 s  1.75000x gain
+Take 3  6.467 s  1.200 s  1.75000x gain
+Take 4  7.733 s  3.120 s  1.75000x gain
+Take 5  10.967 s  3.960 s  1.75000x gain
+Take 6  15.100 s  3.760 s  1.75000x gain
+Take 7  18.967 s  4.080 s  1.75000x gain
+Take 8  23.300 s  2.870 s  1.75000x gain
+Demo duration  27.133 s
+Demo SHA-256 b339ea8012de40dfe908110ee16209f3e97e22d4399d179aacf85fc76c057908
